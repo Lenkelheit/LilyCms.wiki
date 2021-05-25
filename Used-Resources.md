@@ -8,3 +8,5 @@
 
 [TinyMCE](https://www.tiny.cloud/docs/general-configuration-guide/basic-setup/)
 
+[Url slug](https://stackoverflow.com/questions/19256323/regex-to-match-a-slug)
+
