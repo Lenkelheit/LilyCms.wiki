@@ -10,3 +10,9 @@
 
 [Url slug](https://stackoverflow.com/questions/19256323/regex-to-match-a-slug)
 
+Make TinyMCE use base64 for images saving:
+[1](https://www.tiny.cloud/docs/configure/file-image-upload/#exampleusingimages_dataimg_filter),
+[2](https://stackoverflow.com/questions/42947331/how-to-encode-image-to-base64-in-tinymce)
+
+
+
