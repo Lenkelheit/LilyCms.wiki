@@ -5,3 +5,6 @@
 [DTO](https://docs.microsoft.com/en-us/aspnet/web-api/overview/data/using-web-api-with-entity-framework/part-5)
 
 [Angular resolvers](https://javascript.plainenglish.io/angular-resolver-for-prefetching-data-angular-guards-resolve-40fda257d666)
+
+[TinyMCE](https://www.tiny.cloud/docs/general-configuration-guide/basic-setup/)
+
