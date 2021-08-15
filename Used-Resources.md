@@ -16,5 +16,7 @@ Make TinyMCE use base64 for images saving:
 [1](https://www.tiny.cloud/docs/configure/file-image-upload/#exampleusingimages_dataimg_filter),
 [2](https://stackoverflow.com/questions/42947331/how-to-encode-image-to-base64-in-tinymce)
 
-
+Url Slugs:
+[1](https://stackoverflow.com/questions/2920744/url-slugify-algorithm-in-c),
+[2](https://stackoverflow.com/questions/25259/how-does-stack-overflow-generate-its-seo-friendly-urls)
 
