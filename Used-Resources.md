@@ -20,3 +20,14 @@ How to make url slugs from text:
 [1](https://stackoverflow.com/questions/2920744/url-slugify-algorithm-in-c),
 [2](https://stackoverflow.com/questions/25259/how-does-stack-overflow-generate-its-seo-friendly-urls)
 
+Google authentication:
+[1](https://medium.com/@danilrabizo/google-authentication-in-the-angular-application-e86df69be58a)
+[2](https://levelup.gitconnected.com/how-to-sign-in-with-google-in-angular-and-use-jwt-based-net-core-api-authentication-rsa-6635719fb86c)
+[3](https://code-maze.com/how-to-sign-in-with-google-angular-aspnet-webapi/)
+
+Google auth Credentials:
+[1](https://console.cloud.google.com/apis/credentials?project=lilycms&supportedpurview=project)
+
+With refresh tokens:
+[1](https://fullstackmark.com/post/19/jwt-authentication-flow-with-refresh-tokens-in-aspnet-core-web-api)
+[2](https://jasonwatmore.com/post/2020/05/25/aspnet-core-3-api-jwt-authentication-with-refresh-tokens)
