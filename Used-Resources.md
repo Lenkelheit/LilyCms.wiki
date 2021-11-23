@@ -35,3 +35,8 @@ Google auth with refresh tokens:
 Gihub Actions:
 
 - [Apply EF migrations in GitHub workflow](https://stackoverflow.com/questions/59234655/apply-ef-migrations-in-github-workflow)
+
+Not used, but interesting:
+
+- [GitHub Actions to connect to Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/connect-github-actions-sql-db)
+- [Continuous database deployment with GitHub Actions](https://dotnetthoughts.net/continuous-database-deployment-with-github-actions/)
