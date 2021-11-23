@@ -40,3 +40,4 @@ Not used, but interesting:
 
 - [GitHub Actions to connect to Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/connect-github-actions-sql-db)
 - [Continuous database deployment with GitHub Actions](https://dotnetthoughts.net/continuous-database-deployment-with-github-actions/)
+- [Github actions with sql example](https://github.com/Azure/actions-workflow-samples/blob/master/Database/SQL-on-Azure.yml)
