@@ -31,3 +31,7 @@ Google auth credentials:
 Google auth with refresh tokens:
 [1](https://fullstackmark.com/post/19/jwt-authentication-flow-with-refresh-tokens-in-aspnet-core-web-api)
 [2](https://jasonwatmore.com/post/2020/05/25/aspnet-core-3-api-jwt-authentication-with-refresh-tokens)
+
+Gihub Actions:
+
+- [Apply EF migrations in GitHub workflow](https://stackoverflow.com/questions/59234655/apply-ef-migrations-in-github-workflow)
