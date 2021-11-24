@@ -34,6 +34,8 @@ Google auth with refresh tokens:
 
 Gihub Actions:
 
+- [Build a .NET web app using GitHub Actions](https://docs.microsoft.com/en-us/dotnet/architecture/devops-for-aspnet-developers/actions-build)
+- [Deploy a .NET web app using GitHub Actions](https://docs.microsoft.com/en-us/dotnet/architecture/devops-for-aspnet-developers/actions-deploy)
 - [Apply EF migrations in GitHub workflow](https://stackoverflow.com/questions/59234655/apply-ef-migrations-in-github-workflow)
 
 Not used, but interesting:
