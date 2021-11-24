@@ -45,3 +45,5 @@ Not used, but interesting:
 [Entity Framework Core tools reference - .NET Core CLI](https://docs.microsoft.com/en-us/ef/core/cli/dotnet#dotnet-ef-database-update)
 
 [How to Deploy Angular and ASP.NET Core to Azure — Complete Guide](https://medium.com/@omikolaj1/complete-guide-to-deploying-angular-and-asp-net-33a0976d0ec1)
+
+[Angular loader on http requests](https://stackoverflow.com/questions/49385369/angular-show-spinner-for-every-http-request-with-very-less-code-changes)
