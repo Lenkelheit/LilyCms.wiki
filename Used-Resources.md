@@ -24,6 +24,7 @@ Google authentication:
 [1](https://medium.com/@danilrabizo/google-authentication-in-the-angular-application-e86df69be58a)
 [2](https://levelup.gitconnected.com/how-to-sign-in-with-google-in-angular-and-use-jwt-based-net-core-api-authentication-rsa-6635719fb86c)
 [3](https://code-maze.com/how-to-sign-in-with-google-angular-aspnet-webapi/)
+[4](https://stackoverflow.com/questions/54694466/google-login-in-angular-7-with-net-core-api)
 
 Google auth credentials:
 [1](https://console.cloud.google.com/apis/credentials?project=lilycms&supportedpurview=project)
